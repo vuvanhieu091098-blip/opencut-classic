@@ -41,8 +41,8 @@ export function SoundsView() {
 			<Tabs defaultValue="sound-effects" className="flex h-full flex-col">
 				<div className="px-3 pt-4 pb-0">
 					<TabsList>
-						<TabsTrigger value="sound-effects">Sound effects</TabsTrigger>
-						<TabsTrigger value="saved">Saved</TabsTrigger>
+						<TabsTrigger value="sound-effects">Hiệu ứng âm thanh</TabsTrigger>
+						<TabsTrigger value="saved">Đã lưu</TabsTrigger>
 					</TabsList>
 				</div>
 				<Separator className="my-4" />
@@ -145,7 +145,7 @@ function SoundEffectsView() {
 					console.error("Failed to fetch top sounds:", error);
 					setError({
 						error:
-							error instanceof Error ? error.message : "Failed to load sounds",
+							error instanceof Error ? error.message : "Tải âm thanh không được",
 					});
 				}
 			} finally {
@@ -227,7 +227,7 @@ function SoundEffectsView() {
 		<div className="mt-1 flex h-full flex-col gap-5">
 			<div className="flex items-center gap-3">
 				<Input
-					placeholder="Search sound effects"
+					placeholder="Tìm hiệu ứng âm thanh"
 					className="w-full"
 					containerClassName="w-full"
 					value={searchQuery}
@@ -256,8 +256,8 @@ function SoundEffectsView() {
 						</DropdownMenuCheckboxItem>
 						<div className="text-muted-foreground px-2 py-1.5 text-xs">
 							{showCommercialOnly
-								? "Only showing sounds licensed for commercial use"
-								: "Showing all sounds regardless of license"}
+								? "Chỉ hiện âm thanh được phép dùng thương mại"
+								: "Hiện mọi âm thanh bất kể giấy phép"}
 						</div>
 					</DropdownMenuContent>
 				</DropdownMenu>
@@ -276,7 +276,7 @@ function SoundEffectsView() {
 							</div>
 						)}
 						{isSearching && searchQuery && (
-							<div className="text-muted-foreground text-sm">Searching...</div>
+							<div className="text-muted-foreground text-sm">Đang tìm...</div>
 						)}
 						{displayedSounds.map((sound) => (
 							<AudioItem
@@ -288,7 +288,7 @@ function SoundEffectsView() {
 						))}
 						{!isLoading && !isSearching && displayedSounds.length === 0 && (
 							<div className="text-muted-foreground text-sm">
-								{searchQuery ? "No sounds found" : "No sounds available"}
+								{searchQuery ? "Không tìm thấy âm thanh" : "Chưa có âm thanh"}
 							</div>
 						)}
 						{isLoadingMore && (
@@ -405,9 +405,9 @@ function SavedSoundsView() {
 					className="text-muted-foreground size-10"
 				/>
 				<div className="flex flex-col gap-2 text-center">
-					<p className="text-lg font-medium">No saved sounds</p>
+					<p className="text-lg font-medium">Chưa lưu âm thanh nào</p>
 					<p className="text-muted-foreground text-sm text-balance">
-						Click the heart icon on any sound to save it here
+						Bấm biểu tượng trái tim ở âm thanh để lưu vào đây
 					</p>
 				</div>
 			</div>
@@ -433,9 +433,9 @@ function SavedSoundsView() {
 					</DialogTrigger>
 					<DialogContent>
 						<DialogHeader>
-							<DialogTitle>Clear all saved sounds?</DialogTitle>
+							<DialogTitle>Xóa hết âm thanh đã lưu?</DialogTitle>
 							<DialogDescription>
-								This will permanently remove all {savedSounds.length} saved
+								Thao tác này sẽ xóa vĩnh viễn {savedSounds.length} âm thanh đã lưu
 								sounds from your collection. This action cannot be undone.
 							</DialogDescription>
 						</DialogHeader>
@@ -537,7 +537,7 @@ function AudioItem({ sound, isPlaying, onPlay }: AudioItemProps) {
 					size="icon"
 					className="text-muted-foreground hover:text-foreground w-auto !opacity-100"
 					onClick={handleAddToTimeline}
-					title="Add to timeline"
+					title="Thêm vào dòng thời gian"
 				>
 					<HugeiconsIcon icon={PlusSignIcon} />
 				</Button>
@@ -550,7 +550,7 @@ function AudioItem({ sound, isPlaying, onPlay }: AudioItemProps) {
 							: "text-muted-foreground"
 					}`}
 					onClick={handleSaveClick}
-					title={isSaved ? "Remove from saved" : "Save sound"}
+					title={isSaved ? "Bỏ khỏi mục đã lưu" : "Lưu âm thanh"}
 				>
 					<HugeiconsIcon
 						icon={FavouriteIcon}
