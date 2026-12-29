@@ -37,6 +37,7 @@ export type ModifierBasedShortcutKey = `${ModifierKeys}+${Key}`;
 export type SingleCharacterShortcutKey = `${Key}`;
 
 export type ShortcutKey = ModifierBasedShortcutKey | SingleCharacterShortcutKey;
+
 const MODIFIER_SET: ReadonlySet<string> = new Set([
 	"ctrl",
 	"alt",

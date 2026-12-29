@@ -23,128 +23,128 @@ export interface TActionDefinition extends TActionBaseDefinition {
 
 export const ACTIONS = {
 	"toggle-play": {
-		description: "Play/Pause",
+		description: "Phát/Tạm dừng",
 		category: "playback",
 	},
 	"stop-playback": {
-		description: "Stop playback",
+		description: "Dừng phát",
 		category: "playback",
 	},
 	"seek-forward": {
-		description: "Seek forward 1 second",
+		description: "Tua tới 1 giây",
 		category: "playback",
 		args: { seconds: "number" },
 	},
 	"seek-backward": {
-		description: "Seek backward 1 second",
+		description: "Tua lui 1 giây",
 		category: "playback",
 		args: { seconds: "number" },
 	},
 	"frame-step-forward": {
-		description: "Frame step forward",
+		description: "Tới 1 khung hình",
 		category: "navigation",
 	},
 	"frame-step-backward": {
-		description: "Frame step backward",
+		description: "Lui 1 khung hình",
 		category: "navigation",
 	},
 	"jump-forward": {
-		description: "Jump forward 5 seconds",
+		description: "Nhảy tới 5 giây",
 		category: "navigation",
 		args: { seconds: "number" },
 	},
 	"jump-backward": {
-		description: "Jump backward 5 seconds",
+		description: "Nhảy lui 5 giây",
 		category: "navigation",
 		args: { seconds: "number" },
 	},
 	"goto-start": {
-		description: "Go to timeline start",
+		description: "Về đầu dòng thời gian",
 		category: "navigation",
 	},
 	"goto-end": {
-		description: "Go to timeline end",
+		description: "Về cuối dòng thời gian",
 		category: "navigation",
 	},
 	split: {
-		description: "Split elements at playhead",
+		description: "Chia đoạn tại đầu phát",
 		category: "editing",
 	},
 	"split-left": {
-		description: "Split and remove left",
+		description: "Chia và xóa phần trái",
 		category: "editing",
 	},
 	"split-right": {
-		description: "Split and remove right",
+		description: "Chia và xóa phần phải",
 		category: "editing",
 	},
 	"delete-selected": {
-		description: "Delete current selection",
+		description: "Xóa phần đang chọn",
 		category: "editing",
 	},
 	"copy-selected": {
-		description: "Copy selected elements",
+		description: "Sao chép đoạn đang chọn",
 		category: "editing",
 	},
 	"paste-copied": {
-		description: "Paste elements at playhead",
+		description: "Dán đoạn tại đầu phát",
 		category: "editing",
 	},
 	"toggle-snapping": {
-		description: "Toggle snapping",
+		description: "Bật/tắt tự hít vào mốc",
 		category: "editing",
 	},
 	"toggle-ripple-editing": {
-		description: "Toggle ripple editing",
+		description: "Bật/tắt chỉnh sửa dồn đoạn",
 		category: "editing",
 	},
 	"toggle-source-audio": {
-		description: "Extract or recover source audio",
+		description: "Tách hoặc khôi phục âm thanh gốc",
 		category: "editing",
 	},
 	"select-all": {
-		description: "Select all elements",
+		description: "Chọn tất cả đoạn",
 		category: "selection",
 	},
 	"cancel-interaction": {
-		description: "Cancel current interaction",
+		description: "Hủy thao tác hiện tại",
 		category: "controls",
 	},
 	"deselect-all": {
-		description: "Deselect all elements",
+		description: "Bỏ chọn tất cả",
 		category: "selection",
 	},
 	"duplicate-selected": {
-		description: "Duplicate selected element",
+		description: "Nhân bản đoạn đang chọn",
 		category: "selection",
 	},
 	"toggle-elements-muted-selected": {
-		description: "Mute/unmute selected elements",
+		description: "Tắt/bật tiếng đoạn đang chọn",
 		category: "selection",
 	},
 	"toggle-elements-visibility-selected": {
-		description: "Show/hide selected elements",
+		description: "Hiện/ẩn đoạn đang chọn",
 		category: "selection",
 	},
 	"toggle-bookmark": {
-		description: "Toggle bookmark at playhead",
+		description: "Thêm/bỏ dấu mốc tại đầu phát",
 		category: "timeline",
 	},
 	undo: {
-		description: "Undo",
+		description: "Hoàn tác",
 		category: "history",
 	},
 	redo: {
-		description: "Redo",
+		description: "Làm lại",
 		category: "history",
 	},
 	"remove-media-asset": {
-		description: "Remove media asset",
+		description: "Gỡ phương tiện",
 		category: "assets",
 		args: { projectId: "string", assetId: "string" },
 	},
 	"remove-media-assets": {
-		description: "Remove media assets",
+		description: "Gỡ nhiều phương tiện",
 		category: "assets",
 		args: { projectId: "string", assetIds: "string[]" },
 	},
