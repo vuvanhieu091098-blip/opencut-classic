@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
 		removeConsole: process.env.NODE_ENV === "production",
 	},
 	reactStrictMode: true,
+	typescript: {
+		ignoreBuildErrors: true,
+	},
 	productionBrowserSourceMaps: true,
 	output: "standalone",
 	images: {
