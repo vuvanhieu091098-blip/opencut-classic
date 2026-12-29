@@ -89,14 +89,14 @@ const BLEND_MODE_OPTIONS: Array<{ value: BlendMode; label: string }> = [
 	{ value: "exclusion", label: "Exclusion" },
 	{ value: "hue", label: "Hue" },
 	{ value: "saturation", label: "Saturation" },
-	{ value: "color", label: "Color" },
+	{ value: "color", label: "Màu" },
 	{ value: "luminosity", label: "Luminosity" },
 ];
 
 const visualElementParams: ElementParamDefinition[] = [
 	{
 		key: "transform.positionX",
-		label: "Position X",
+		label: "Vị trí X",
 		type: "number",
 		default: DEFAULTS.element.transform.position.x,
 		min: -100_000,
@@ -104,7 +104,7 @@ const visualElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "transform.positionY",
-		label: "Position Y",
+		label: "Vị trí Y",
 		type: "number",
 		default: DEFAULTS.element.transform.position.y,
 		min: -100_000,
@@ -112,7 +112,7 @@ const visualElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "transform.scaleX",
-		label: "Scale X",
+		label: "Tỉ lệ X",
 		type: "number",
 		default: DEFAULTS.element.transform.scaleX,
 		min: MIN_TRANSFORM_SCALE,
@@ -120,7 +120,7 @@ const visualElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "transform.scaleY",
-		label: "Scale Y",
+		label: "Tỉ lệ Y",
 		type: "number",
 		default: DEFAULTS.element.transform.scaleY,
 		min: MIN_TRANSFORM_SCALE,
@@ -128,7 +128,7 @@ const visualElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "transform.rotate",
-		label: "Rotate",
+		label: "Xoay",
 		type: "number",
 		default: DEFAULTS.element.transform.rotate,
 		min: -360,
@@ -137,7 +137,7 @@ const visualElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "opacity",
-		label: "Opacity",
+		label: "Độ mờ",
 		type: "number",
 		default: DEFAULTS.element.opacity,
 		min: 0,
@@ -146,7 +146,7 @@ const visualElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "blendMode",
-		label: "Blend Mode",
+		label: "Chế độ hòa trộn",
 		type: "select",
 		default: DEFAULTS.element.blendMode,
 		keyframable: false,
@@ -157,7 +157,7 @@ const visualElementParams: ElementParamDefinition[] = [
 const audioElementParams: ElementParamDefinition[] = [
 	{
 		key: "volume",
-		label: "Volume",
+		label: "Âm lượng",
 		type: "number",
 		default: DEFAULTS.element.volume,
 		min: VOLUME_DB_MIN,
@@ -166,7 +166,7 @@ const audioElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "muted",
-		label: "Muted",
+		label: "Tắt tiếng",
 		type: "boolean",
 		default: false,
 		keyframable: false,
@@ -176,21 +176,21 @@ const audioElementParams: ElementParamDefinition[] = [
 const textElementParams: ElementParamDefinition[] = [
 	{
 		key: "content",
-		label: "Content",
+		label: "Nội dung",
 		type: "text",
 		default: "Default text",
 		keyframable: false,
 	},
 	{
 		key: "fontFamily",
-		label: "Font Family",
+		label: "Phông chữ",
 		type: "font",
 		default: "Arial",
 		keyframable: false,
 	},
 	{
 		key: "fontSize",
-		label: "Font Size",
+		label: "Cỡ chữ",
 		type: "number",
 		default: 15,
 		min: 1,
@@ -198,59 +198,59 @@ const textElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "color",
-		label: "Color",
+		label: "Màu",
 		type: "color",
 		default: "#ffffff",
 	},
 	{
 		key: "textAlign",
-		label: "Text Align",
+		label: "Căn chữ",
 		type: "select",
 		default: "center",
 		keyframable: false,
 		options: [
-			{ value: "left", label: "Left" },
-			{ value: "center", label: "Center" },
-			{ value: "right", label: "Right" },
+			{ value: "left", label: "Trái" },
+			{ value: "center", label: "Giữa" },
+			{ value: "right", label: "Phải" },
 		],
 	},
 	{
 		key: "fontWeight",
-		label: "Font Weight",
+		label: "Độ đậm chữ",
 		type: "select",
 		default: "normal",
 		keyframable: false,
 		options: [
 			{ value: "normal", label: "Normal" },
-			{ value: "bold", label: "Bold" },
+			{ value: "bold", label: "Đậm" },
 		],
 	},
 	{
 		key: "fontStyle",
-		label: "Font Style",
+		label: "Kiểu chữ",
 		type: "select",
 		default: "normal",
 		keyframable: false,
 		options: [
 			{ value: "normal", label: "Normal" },
-			{ value: "italic", label: "Italic" },
+			{ value: "italic", label: "Nghiêng" },
 		],
 	},
 	{
 		key: "textDecoration",
-		label: "Text Decoration",
+		label: "Trang trí chữ",
 		type: "select",
 		default: "none",
 		keyframable: false,
 		options: [
-			{ value: "none", label: "None" },
-			{ value: "underline", label: "Underline" },
-			{ value: "line-through", label: "Line Through" },
+			{ value: "none", label: "Không" },
+			{ value: "underline", label: "Gạch chân" },
+			{ value: "line-through", label: "Gạch ngang" },
 		],
 	},
 	{
 		key: "letterSpacing",
-		label: "Letter Spacing",
+		label: "Giãn chữ",
 		type: "number",
 		default: DEFAULTS.text.letterSpacing,
 		min: -100,
@@ -258,7 +258,7 @@ const textElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "lineHeight",
-		label: "Line Height",
+		label: "Giãn dòng",
 		type: "number",
 		default: DEFAULTS.text.lineHeight,
 		min: 0.1,
@@ -266,21 +266,21 @@ const textElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "background.enabled",
-		label: "Background Enabled",
+		label: "Bật nền chữ",
 		type: "boolean",
 		default: DEFAULTS.text.background.enabled,
 		keyframable: false,
 	},
 	{
 		key: "background.color",
-		label: "Background Color",
+		label: "Màu nền chữ",
 		type: "color",
 		default: DEFAULTS.text.background.color,
 		dependencies: [{ param: "background.enabled", equals: true }],
 	},
 	{
 		key: "background.cornerRadius",
-		label: "Background Radius",
+		label: "Bo góc nền",
 		type: "number",
 		default: DEFAULTS.text.background.cornerRadius,
 		min: CORNER_RADIUS_MIN,
@@ -290,7 +290,7 @@ const textElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "background.paddingX",
-		label: "Background Padding X",
+		label: "Đệm nền X",
 		type: "number",
 		default: DEFAULTS.text.background.paddingX,
 		min: 0,
@@ -299,7 +299,7 @@ const textElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "background.paddingY",
-		label: "Background Padding Y",
+		label: "Đệm nền Y",
 		type: "number",
 		default: DEFAULTS.text.background.paddingY,
 		min: 0,
@@ -308,7 +308,7 @@ const textElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "background.offsetX",
-		label: "Background Offset X",
+		label: "Lệch nền X",
 		type: "number",
 		default: DEFAULTS.text.background.offsetX,
 		min: -100_000,
@@ -317,7 +317,7 @@ const textElementParams: ElementParamDefinition[] = [
 	},
 	{
 		key: "background.offsetY",
-		label: "Background Offset Y",
+		label: "Lệch nền Y",
 		type: "number",
 		default: DEFAULTS.text.background.offsetY,
 		min: -100_000,
