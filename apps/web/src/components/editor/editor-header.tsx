@@ -79,9 +79,9 @@ function ProjectDropdown() {
 					name: newName.trim(),
 				});
 			} catch (error) {
-				toast.error("Failed to rename project", {
+				toast.error("Đổi tên dự án không được", {
 					description:
-						error instanceof Error ? error.message : "Please try again",
+						error instanceof Error ? error.message : "Vui lòng thử lại",
 				});
 			} finally {
 				setOpenDialog(null);
@@ -97,9 +97,9 @@ function ProjectDropdown() {
 				});
 				router.push("/projects");
 			} catch (error) {
-				toast.error("Failed to delete project", {
+				toast.error("Xóa dự án không được", {
 					description:
-						error instanceof Error ? error.message : "Please try again",
+						error instanceof Error ? error.message : "Vui lòng thử lại",
 				});
 			} finally {
 				setOpenDialog(null);
@@ -114,7 +114,7 @@ function ProjectDropdown() {
 					<Button variant="ghost" size="icon" className="p-1 rounded-sm size-8">
 						<Image
 							src={DEFAULT_LOGO_URL}
-							alt="Project thumbnail"
+							alt="Ảnh bìa dự án"
 							width={32}
 							height={32}
 							className="invert dark:invert-0 size-5"
@@ -206,9 +206,9 @@ function EditableProjectName() {
 					name: newName,
 				});
 			} catch (error) {
-				toast.error("Failed to rename project", {
+				toast.error("Đổi tên dự án không được", {
 					description:
-						error instanceof Error ? error.message : "Please try again",
+						error instanceof Error ? error.message : "Vui lòng thử lại",
 				});
 			}
 		}
