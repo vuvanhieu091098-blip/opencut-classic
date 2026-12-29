@@ -110,10 +110,10 @@ export function getSourceAudioActionLabel({
 	element,
 }: {
 	element: VideoElement;
-}): "Extract audio" | "Recover audio" {
+}): "Tách âm thanh" | "Khôi phục âm thanh" {
 	return isSourceAudioSeparated({ element })
-		? "Recover audio"
-		: "Extract audio";
+		? "Khôi phục âm thanh"
+		: "Tách âm thanh";
 }
 
 function cloneVolumeAnimations({
