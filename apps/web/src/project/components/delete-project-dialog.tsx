@@ -38,29 +38,29 @@ export function DeleteProjectDialog({
 					<DialogTitle>
 						{singleName ? (
 							<>
-								{"Delete '"}
+								{"Xóa '"}
 								<span className="inline-block max-w-[300px] truncate align-bottom">
 									{singleName}
 								</span>
 								{"'?"}
 							</>
 						) : (
-							`Delete ${count} projects?`
+							`Xóa ${count} dự án?`
 						)}
 					</DialogTitle>
 				</DialogHeader>
 				<DialogBody>
 					<Alert variant="destructive">
-						<AlertTitle>Warning</AlertTitle>
+						<AlertTitle>Cảnh báo</AlertTitle>
 						<AlertDescription>
-							This will permanently delete{" "}
-							{singleName ? `"${singleName}"` : `${count} projects`} and all
-							associated files.
+							Thao tác này sẽ xóa vĩnh viễn{" "}
+							{singleName ? `"${singleName}"` : `${count} dự án`} cùng mọi
+							file liên quan.
 						</AlertDescription>
 					</Alert>
 					<div className="flex flex-col gap-3">
 						<Label className="text-xs font-semibold text-slate-500">
-							Type "DELETE" to confirm
+							Gõ "DELETE" để xác nhận
 						</Label>
 						<Input
 							type="text"
@@ -72,10 +72,10 @@ export function DeleteProjectDialog({
 				</DialogBody>
 				<DialogFooter>
 					<Button variant="outline" onClick={() => onOpenChange(false)}>
-						Cancel
+						Hủy
 					</Button>
 					<Button variant="destructive" onClick={onConfirm}>
-						Delete project
+						Xóa dự án
 					</Button>
 				</DialogFooter>
 			</DialogContent>
