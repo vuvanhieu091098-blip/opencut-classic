@@ -24,7 +24,7 @@ export function TextView() {
 	};
 
 	return (
-		<PanelView title="Text">
+		<PanelView title="Chữ">
 			<DraggableItem
 				name="Default text"
 				preview={
