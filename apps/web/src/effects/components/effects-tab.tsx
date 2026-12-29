@@ -143,7 +143,7 @@ export function ClipEffectsTab({
 	return (
 		<div className="flex flex-col h-full">
 			<div className="border-b px-3.5 h-11 shrink-0 flex items-center">
-				<SectionTitle>Effects</SectionTitle>
+				<SectionTitle>Hiệu ứng</SectionTitle>
 			</div>
 			{effects.length === 0 ? (
 				<EmptyView />
@@ -214,9 +214,9 @@ function EmptyView() {
 				strokeWidth={1}
 			/>
 			<div className="flex flex-col gap-2">
-				<h3 className="font-medium text-foreground">No effects</h3>
+				<h3 className="font-medium text-foreground">Chưa có hiệu ứng</h3>
 				<p className="text-muted-foreground text-sm text-balance max-w-44">
-					Add effects to this layer from the Assets panel.
+					Thêm hiệu ứng cho lớp này từ mục Phương tiện.
 				</p>
 			</div>
 			<Button

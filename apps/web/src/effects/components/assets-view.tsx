@@ -13,7 +13,7 @@ export function EffectsView() {
 	const effects = effectsRegistry.getAll();
 
 	return (
-		<PanelView title="Effects">
+		<PanelView title="Hiệu ứng">
 			<EffectsGrid effects={effects} />
 		</PanelView>
 	);
